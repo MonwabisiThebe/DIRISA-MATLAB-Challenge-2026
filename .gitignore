@@ -1,0 +1,10 @@
+# Organisers' material: kept locally, not published
+data/*.csv
+docs/*.pdf
+# MATLAB autosave and editor files
+*.asv
+*.m~
+slprj/
+# OS
+.DS_Store
+Thumbs.db
