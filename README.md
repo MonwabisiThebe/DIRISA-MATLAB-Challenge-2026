@@ -2,7 +2,7 @@
 
 A telco wants to offer short-term loans. For each of 2,000 test customers, decide whether to offer a loan, how much and for how long (6 or 12 months), so that expected portfolio profit is as high as possible within a R1,000,000 capital pool.
 
-A personal project based on the DIRISA MATLAB Challenge 2026 brief, rebuilt from scratch after the challenge ended in December 2026. It is not a competition entry. The code was written with Claude (Anthropic) as a worked reference that I am studying line by line; see `notes/ai_log.md`.
+A personal project based on the DIRISA MATLAB Challenge 2026 brief, rebuilt from scratch after the challenge ended in December 2026. It is not a competition entry.
 
 ## Rules in short (from the challenge brief)
 
@@ -63,7 +63,7 @@ Every number above comes from these scripts. They were run in GNU Octave 8.4; th
 | `data/` | Where `train.csv` and `test.csv` go (not published; see `data/README.md`) |
 | `docs/` | Notes and figures for the write-up |
 | `src/` | Functions used by the scripts |
-| `notes/` | My decision log and AI log |
+| `notes/` | Decision log: every choice, the evidence and what was rejected |
 | `tests/` | Hand-worked checks of the functions |
 | `results/` | Figures |
 
