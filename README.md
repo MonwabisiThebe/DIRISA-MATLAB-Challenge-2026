@@ -32,6 +32,6 @@ A personal project, written and run in MATLAB from scratch, based on the DIRISA 
 - [x] Validate in money terms: R73,082 realised profit per R1m fold (`validate.m`)
 - [x] Decision rule: L_max, 12 months, offer if expected profit > 0 (`src/decideLoans.m`)
 - [x] Spend the R1m: rank by profit per rand, skip loans that do not fit
-- [ ] Write and check `submission.csv`
-- [ ] One figure
+- [x] Write and check `submission.csv` (`solution.m`, 8 rule checks)
+- [x] One figure (`results/fig2_who_gets_funded.png`)
 - [ ] Write up the approach and results in my own words

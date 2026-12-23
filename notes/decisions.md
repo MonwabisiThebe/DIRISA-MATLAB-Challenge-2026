@@ -18,3 +18,7 @@ One entry per decision: what I chose, why, the evidence, and what I rejected.
 | Stage 3 | Always 12 months | With one p per customer, 12 months earns 0.075·L more than 6 months; `decideLoans` still compares both | | 6 months |
 | Stage 3 | No safety margin (offer when expected profit > R0) | A R25 margin changes profit by R125 (noise); R50 or more loses money | Margin test in `validate.m` | Margins of R25 to R200 |
 | Stage 3 | Fund down the profit-per-rand list, skipping a loan that no longer fits | Uses the budget almost fully (about R999,900 of R1m) without breaking the cap | | Stopping at the first loan that does not fit |
+| Stage 4 | Fit the final model on all 10,000 training customers, then predict test | Cross-validation chose the recipe; the final model should use all the data | `solution.m` | Averaging the 5 fold models |
+| Stage 4 | Submit the model's honest p | The brief scores expected profit with the submitted p, so a lower p would inflate the score without making a single loan safer | | Shading p down |
+| Stage 4 | Check the submission against every rule before writing it | A broken rule should stop the script, not reach the judges | `checkSubmission`: 8 rules | |
+| Stage 4 | Result | 756 loans, R999,868 lent, all 12 months, expected profit R67,648; 1,127 customers were profitable at L_max (R1.41m of demand), so 371 miss out when the R1m runs out | `solution.m` output | |

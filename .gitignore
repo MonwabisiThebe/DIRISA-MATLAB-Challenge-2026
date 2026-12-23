@@ -8,3 +8,6 @@ slprj/
 # OS
 .DS_Store
 Thumbs.db
+
+# Output built from the test data; run solution.m to recreate it
+submission.csv
