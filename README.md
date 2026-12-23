@@ -29,9 +29,9 @@ A personal project, written and run in MATLAB from scratch, based on the DIRISA 
 
 - [x] Explore the data and write down what I see (`explore.m`)
 - [x] Default model: logistic regression, AUC 0.75 out of fold (`validate.m`)
-- [ ] Validate in money terms, not only accuracy
-- [ ] Decision rule: amount, term, offer or not
-- [ ] Spend the R1m: ranking and allocation
+- [x] Validate in money terms: R73,082 realised profit per R1m fold (`validate.m`)
+- [x] Decision rule: L_max, 12 months, offer if expected profit > 0 (`src/decideLoans.m`)
+- [x] Spend the R1m: rank by profit per rand, skip loans that do not fit
 - [ ] Write and check `submission.csv`
 - [ ] One figure
 - [ ] Write up the approach and results in my own words
