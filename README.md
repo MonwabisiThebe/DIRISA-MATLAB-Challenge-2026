@@ -28,7 +28,7 @@ A personal project, written and run in MATLAB from scratch, based on the DIRISA 
 ## Progress
 
 - [x] Explore the data and write down what I see (`explore.m`)
-- [ ] Baseline default model
+- [x] Default model: logistic regression, AUC 0.75 out of fold (`validate.m`)
 - [ ] Validate in money terms, not only accuracy
 - [ ] Decision rule: amount, term, offer or not
 - [ ] Spend the R1m: ranking and allocation
