@@ -21,12 +21,13 @@ A personal project, written and run in MATLAB from scratch, based on the DIRISA 
 | --- | --- |
 | `data/` | Where `train.csv` and `test.csv` go (not published; see `data/README.md`) |
 | `docs/` | Notes and figures for the write-up |
+| `src/` | Functions used by the scripts |
 | `notes/` | My decision log and AI log |
 | `results/` | Figures and outputs |
 
 ## Progress
 
-- [ ] Explore the data and write down what I see
+- [x] Explore the data and write down what I see (`explore.m`)
 - [ ] Baseline default model
 - [ ] Validate in money terms, not only accuracy
 - [ ] Decision rule: amount, term, offer or not
