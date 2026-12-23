@@ -56,6 +56,15 @@ Every number above comes from these scripts. They were run in GNU Octave 8.4; th
 - Expected profit is scored with the lender's own p, so it is only as honest as the model. These are the model's unadjusted probabilities.
 - With one 12-month default label, the model cannot say whether risk differs between a 6- and a 12-month loan.
 
+## Use of AI
+
+This project was developed with AI assistance (Claude, by Anthropic). AI was used as a tool, not as a substitute for checking:
+
+- every number in this README is produced by the scripts and can be reproduced by running them;
+- 12 tests check the functions against answers worked out by hand;
+- the model was cross-checked against an independent implementation (scikit-learn), which matches to within 0.000001;
+- every modelling choice is recorded with its evidence, and the options rejected, in `notes/decisions.md`.
+
 ## Layout
 
 | Folder | Contents |
